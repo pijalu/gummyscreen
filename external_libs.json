@@ -1,0 +1,36 @@
+{
+  "libraries": [
+    {
+      "name": "libhv",
+      "repo": "https://github.com/ithewei/libhv.git",
+      "version": "v1.3.3",
+      "build_system": "cmake",
+      "cmake_options": {
+        "WITH_OPENSSL": true,
+        "BUILD_SHARED": false,
+        "BUILD_STATIC": true,
+        "BUILD_EXAMPLES": false,
+        "BUILD_UNITTEST": false
+      },
+      "build_config": "Release",
+      "include_paths": [
+        "build/include"
+      ],
+      "lib_paths": [
+        "build/lib",
+        "build"
+      ],
+      "lib_names": [
+        "hv_static",
+        "hv"
+      ],
+      "system_libs": [
+        {
+          "Linux": "pthread",
+          "Darwin": "pthread"
+        }
+      ],
+      "defines": []
+    }
+  ]
+}
